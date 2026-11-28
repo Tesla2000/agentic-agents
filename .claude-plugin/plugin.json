@@ -1,0 +1,7 @@
+{
+  "name": "agentic-agents",
+  "version": "1.0.0",
+  "description": "Shared Claude Code subagents",
+  "license": "MIT",
+  "author": {"name": "Tesla2000"}
+}

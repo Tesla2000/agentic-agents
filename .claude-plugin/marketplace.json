@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentic-agents",
+  "owner": {"name": "Tesla2000"},
+  "description": "Shared Claude Code subagents",
+  "plugins": [
+    {"name": "agentic-agents", "source": "./", "description": "Shared Claude Code subagents"}
+  ]
+}
